@@ -1,0 +1,11 @@
+{
+  "name": "doc-alchemy-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "5-stage structural bridge converting Markdown, CSV/TSV, JSON, logs, and pre-extracted OCR text into SpecForge envelopes and KDEv2 Canonical Graph v2.0 (100% read-only in-memory).",
+  "type": "module",
+  "bin": { "dab": "./bin/dab.mjs" },
+  "engines": { "node": ">=18.0.0" },
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "license": "MIT"
+}

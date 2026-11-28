@@ -1,0 +1,9 @@
+{
+  "name": "doc-alchemy-bridge",
+  "version": "1.0.0",
+  "description": "5-stage text/table/OCR-text structural bridge toward SpecForge and KDEv2 Canonical Graph v2.0.",
+  "skills": "./skills/",
+  "rules": "./rules/",
+  "mcpServers": "./mcp_config.json",
+  "logo": "./assets/logo.svg"
+}
