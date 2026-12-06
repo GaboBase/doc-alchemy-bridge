@@ -45,3 +45,8 @@ All MCP tools are annotated read-only and non-destructive. They operate on suppl
 - `skills/`, `plugin.json`, and `.codex-plugin/` — agent workflow and host metadata.
 
 DAB structures supplied material; it does not certify semantic truth, infer unavailable source data, or replace review by the downstream SpecForge/KDE consumer.
+
+## Ecosystem audit reference
+
+- [Repository reference and M2M executor guide](docs/REPOSITORY-REFERENCE.md) — static contract comparison; no generated output is certified.
+
